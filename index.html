@@ -318,6 +318,26 @@
         box-shadow: none;
       }
     }
+    .btn-principal {
+      display: block;
+      background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+      color: white;
+      text-align: center;
+      padding: 20px 40px;
+      margin: 25px auto;
+      border-radius: 15px;
+      text-decoration: none;
+      font-size: 1.3em;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: all 0.3s;
+      max-width: 600px;
+    }
+    .btn-principal:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+    }
     @media (max-width: 768px) {
       .semaforo {
         flex-direction: column;
@@ -335,6 +355,10 @@
 <div class="container">
   <h1>📘 Apostila DETRAN RS</h1>
   <p class="subtitle">✋ Material Adaptado para Pessoa Surda — Foco em Comunicação Visual</p>
+
+  <a href="https://www.detran.rs.gov.br/habilitacao-cnh/servicos/977" target="_blank" class="btn-principal">
+    🗓️ Simulado de PROVA teórica do Detran RS
+  </a>
 
   <div class="destaque">
     ⚠️ Este material usa IMAGENS, CORES e ÍCONES para facilitar o aprendizado visual
@@ -813,8 +837,9 @@ Se não tem placa:
     <div class="video-aviso">
       <span style="font-size: 1.5em;">🎥</span>
       <div>
-        <strong>Vídeos com LEGENDAS ou em LIBRAS:</strong><br>
-        Procure no YouTube por: "placas de trânsito libras" ou "legislação de trânsito legenda"
+        <strong>VÍDEO com LEGENDAS ou em LIBRAS:</strong><br>
+        • Procure no YouTube por: "placas de trânsito libras" ou "legislação de trânsito legenda"<br>
+        • <a href="https://www.youtube.com/watch?v=Xke2oSOr16k" target="_blank" style="color: #c92a2a; font-weight: bold;">🎬 Material Educativo Recomendado</a>
       </div>
     </div>
 
